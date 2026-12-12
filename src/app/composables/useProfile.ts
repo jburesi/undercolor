@@ -87,7 +87,7 @@ export function useProfile() {
         .from("profiles")
         .select("*")
         .eq("id", user.value.sub)
-        .single();
+        .maybeSingle();
 
       if (fetchError) {
         throw new Error(fetchError.message);

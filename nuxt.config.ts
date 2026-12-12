@@ -1,4 +1,3 @@
-import tailwindcss from "@tailwindcss/vite";
 import { fileURLToPath } from "node:url";
 
 // https://nuxt.com/docs/api/configuration/nuxt-config
@@ -27,26 +26,8 @@ export default defineNuxtConfig({
     "@nuxtjs/supabase",
     "@nuxtjs/i18n",
     "@nuxtjs/seo",
+    "@nuxtjs/tailwindcss",
   ],
-  colorMode: {
-    classSuffix: "",
-  },
-  css: ["~/assets/css/tailwind.css"],
-  vite: {
-    plugins: [tailwindcss()],
-    optimizeDeps: {
-      include: [
-        "@lucide/vue",
-        "class-variance-authority",
-        "jwt-decode",
-        "clsx",
-        "reka-ui",
-        "tailwind-merge",
-        "vue-sonner",
-        "zod",
-      ],
-    },
-  },
   shadcn: {
     prefix: "",
   },

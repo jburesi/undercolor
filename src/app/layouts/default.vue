@@ -6,8 +6,8 @@ const baseRouteName = computed(() => routeBaseName(route));
 const isIndexPage = computed(() => baseRouteName.value === "index");
 </script>
 
+<!-- Regular layout without sidebar -->
 <template>
-  <!-- Regular layout without sidebar -->
   <div class="min-h-screen">
     <header class="flex h-16 shrink-0 items-center border-b px-3">
       <!-- Left: Language switcher -->
